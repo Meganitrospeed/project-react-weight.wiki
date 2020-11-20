@@ -9,3 +9,4 @@ Those were the rough requirements added by the client, here are a few more that 
 Each data-agregator(an administrator) can be from 1 or more organizations, and an easy to view form to know to what organization he is submitting
 A way for each organization to monitor their own stadistics to help them promote health-programs
 A way to easily add new organizations with recruitment
+A way to export the data easily
